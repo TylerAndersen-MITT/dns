@@ -1,12 +1,12 @@
-# Title: pihole-blocklist
+# Title: pihole-blocklist-games
 #
 # This hosts file is for MITT DNS blocking
 #
 # Date: 07 December 2026
 #
-# Fetch the latest version of this file: https://raw.githubusercontent.com/TylerAndersen-MITT/dns/pihole-blocklist
+# Fetch the latest version of this file: https://raw.githubusercontent.com/TylerAndersen-MITT/dns/pihole-blocklist-games
 # Project home page: https://github.com/TylerAndersen-MITT/dns
-# Project releases: https://github.com/TylerAndersen-MITT/hosts/releases
+# Project releases: https://github.com/TylerAndersen-MITT/dns/releases
 #
 # ===============================================================
 
